@@ -1,0 +1,29 @@
+# --- Hemmeligheder (ALDRIG commitér disse) ---
+.env
+.env.local
+*.env
+
+# --- State-filer (genereres af botten) ---
+seen_urls.json
+control_panel.json
+
+# --- Python cache ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# --- Test / midlertidige filer ---
+fb_test/
+fb_response.html
+*.html
+
+# --- VS Code ---
+.vscode/
+!.vscode/extensions.json
+!.vscode/launch.json
+!.vscode/settings.json
+
+# --- macOS / Windows ---
+.DS_Store
+Thumbs.db

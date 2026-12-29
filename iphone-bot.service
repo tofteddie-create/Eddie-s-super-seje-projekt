@@ -1,0 +1,15 @@
+[Unit]
+Description=iPhone Flip Bot
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=%h/iPhone-flip-bot
+ExecStart=%h/iPhone-flip-bot/.venv/bin/python discord_iphone_bot.py
+EnvironmentFile=%h/iPhone-flip-bot/.env
+Restart=always
+RestartSec=30
+User=%i
+
+[Install]
+WantedBy=multi-user.target
